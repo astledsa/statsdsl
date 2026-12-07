@@ -1,0 +1,12 @@
+{
+  "name": "statdsl",
+  "private": true,
+  "type": "module",
+  "scripts": {
+      "test": "node --test transpiler/*.test.js discovery/*.test.js",
+      "test:lean": "node --test lean/verify.integration.js",
+          "test:jax": "node --test target/verify.integration.js",
+                "test:discovery": "node --test discovery/verify.integration.js"
+    },
+  "dependencies": { "zod": "4.6.7" }
+}

@@ -1,0 +1,13 @@
+name = "statdsl"
+defaultTargets = ["statdsl", "discovery"]
+
+[[lean_lib]]
+name = "Model"
+
+[[lean_exe]]
+name = "statdsl"
+root = "Main"
+
+[[lean_exe]]
+name = "discovery"
+root = "Discovery"

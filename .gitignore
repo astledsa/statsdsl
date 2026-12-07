@@ -1,0 +1,28 @@
+node_modules/
+.npm-cache/
+lean/.lake/
+.venv/
+__pycache__/
+front/.bun-cache/
+front/dist/
+
+# Test suites, test-only fixtures, and test output
+*.test.*
+*.spec.*
+*.integration.*
+__tests__/
+tests/
+test_*.py
+*_test.py
+/target/ohlcv_check.py
+/target/ohlcv.statdsl
+coverage/
+.pytest_cache/
+.coverage
+.coverage.*
+
+# Local and generated artifacts
+.DS_Store
+*.py[cod]
+*.certificate.json
+/image.png

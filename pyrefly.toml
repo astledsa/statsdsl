@@ -1,0 +1,3 @@
+project-includes = ["target/**/*.py", "discovery/**/*.py"]
+project-excludes = ["target/.venv/**"]
+python-interpreter = "target/.venv/bin/python"

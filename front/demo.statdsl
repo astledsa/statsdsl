@@ -1,0 +1,7 @@
+param Q : PSDMatrix(3); param R : PosReal
+obs x : Vector(3); obs y : Real
+latent beta : Vector(3)
+
+step = (RandomWalk() >>> MVNormal(0, Q)) >>> (Linear(x) >>> Gaussian(0, R))
+posterior = filter(scan(step), observe(y))
+target_pos = decide(posterior, action=Vector(3), utility=quadratic)
